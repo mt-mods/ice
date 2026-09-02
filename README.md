@@ -3,9 +3,9 @@
 [![Luacheck](https://github.com/mt-mods/ice/workflows/luacheck/badge.svg)](https://github.com/mt-mods/ice/actions)
 [![Translation status](https://translate.luanti.ch/widget/mt-mods/ice/svg-badge.svg)](https://translate.luanti.ch/engage/mt-mods/)
 
-Ice nodes from terumisc
+Ice nodes from [`terumisc`](https://github.com/CubicMelon/terumisc)
 
-Source: [github.com/Terumoc/terumisc](https://github.com/Terumoc/terumisc)
+Adds ice bricks, ice brick walls, and ice doors.
 
 ## Dependencies
 
